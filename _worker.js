@@ -1725,7 +1725,7 @@ rule-providers:
 # ---------------------------------------------------------------------------
 rules:
   # 内网 / RFC1918 网段直连，必须在最前
-   - DOMAIN-SUFFIX,youtube.com,🚀 节点选择
+ - DOMAIN-SUFFIX,youtube.com,🚀 节点选择
   - DOMAIN-SUFFIX,googlevideo.com,🚀 节点选择
   - DOMAIN-SUFFIX,ytimg.com,🚀 节点选择
   - DOMAIN-SUFFIX,google.com,🏠 落地选择
