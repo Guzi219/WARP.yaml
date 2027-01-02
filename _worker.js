@@ -1732,6 +1732,11 @@ rules:
   - DOMAIN-SUFFIX,ai.google.dev,🏠 落地选择
   - DOMAIN-SUFFIX,deepmind.google,🏠 落地选择
   - DOMAIN-KEYWORD,alkalimakersuite,🏠 落地选择
+    - DOMAIN,youtubei.googleapis.com,🚀 节点选择
+    - DOMAIN-SUFFIX,gvt2.com,🚀 节点选择
+    - DOMAIN-SUFFIX,gvt1.com,🚀 节点选择
+    - DOMAIN-SUFFIX,ggpht.com,🚀 节点选择
+    - DOMAIN-SUFFIX,googleusercontent.com,🚀 节点选择
   - RULE-SET,lan-ip,DIRECT,no-resolve
   # 局域网 / 私有域名直连
   - RULE-SET,private,DIRECT
